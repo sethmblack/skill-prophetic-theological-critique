@@ -3,8 +3,8 @@ name: prophetic-theological-critique
 description: Name theological or methodological error clearly and sharply, following with the positive affirmation that necessitates the negation - applying Barth's prophetic "Nein!" method to theological evalu...
 license: MIT
 metadata:
-  version: 1.0.4756
   author: sethmblack
+  version: 1.0.4757
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - prophetic-theological-critique
